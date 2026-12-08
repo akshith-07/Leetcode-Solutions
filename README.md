@@ -169,6 +169,7 @@ The Problems that are solved by me in Leetcode
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [2249-count-the-hidden-sequences](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2249-count-the-hidden-sequences) |
+| [2256-minimum-average-difference](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2262-solving-questions-with-brainpower](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2262-solving-questions-with-brainpower) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2267-minimum-difference-in-sums-after-removal-of-elements](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2267-minimum-difference-in-sums-after-removal-of-elements) |
@@ -677,6 +678,7 @@ The Problems that are solved by me in Leetcode
 | [2145-grid-game](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2145-grid-game) |
 | [2229-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2229-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2249-count-the-hidden-sequences](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2249-count-the-hidden-sequences) |
+| [2256-minimum-average-difference](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2529-range-product-queries-of-powers](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2529-range-product-queries-of-powers) |
 | [2574-left-and-right-sum-differences](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2574-left-and-right-sum-differences) |
