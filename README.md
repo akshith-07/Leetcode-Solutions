@@ -2098,6 +2098,7 @@ The Problems that are solved by me in Leetcode
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshith-07/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/akshith-07/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/akshith-07/Leetcode-Solutions/tree/master/2977-minimum-cost-to-convert-string-ii) |
